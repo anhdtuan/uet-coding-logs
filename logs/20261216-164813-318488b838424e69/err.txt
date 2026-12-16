@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6c6jx7q0\main.py", line 2
+    dict={positives:0;negatives:0;zeros:0}
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fby95rvw\main.py", line 2
+    dict={positives:0;negatives:0;zeros:0}
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sql5hpnm\main.py", line 2
+    dict={positives:0;negatives:0;zeros:0}
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xebyb_2m\main.py", line 2
+    dict={positives:0;negatives:0;zeros:0}
+                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bcq3oq72\main.py", line 2
+    dict={positives:0;negatives:0;zeros:0}
+                     ^
+SyntaxError: invalid syntax

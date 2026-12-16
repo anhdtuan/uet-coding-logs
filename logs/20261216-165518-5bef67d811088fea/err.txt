@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e97spmmb\main.py", line 8, in <module>
+    d2.sort()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t339iw6p\main.py", line 8, in <module>
+    d2.sort()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hcv1c71n\main.py", line 8, in <module>
+    d2.sort()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_nus830z\main.py", line 8, in <module>
+    d2.sort()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zgk9vnbo\main.py", line 8, in <module>
+    d2.sort()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'

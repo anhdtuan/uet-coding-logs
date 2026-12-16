@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e3fy93_4\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f0ft2r3a\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-71bbmmb5\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ap_2d79k\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fxbyq9vg\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3zpaz8_1\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j_7shxge\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vrw_l6u3\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s3xms4a6\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-iby411yp\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dyypvxlz\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lrhv_rmb\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mwi8q7wn\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2xfl3f9n\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6vn0gq5w\main.py", line 2, in <module>
+    dict={positives:0,negatives:0,zeros:0}
+          ^^^^^^^^^
+NameError: name 'positives' is not defined

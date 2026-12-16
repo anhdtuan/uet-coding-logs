@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-68304swd\main.py", line 8, in <module>
+    dict[a].append(b)
+    ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-20r905lc\main.py", line 8, in <module>
+    dict[a].append(b)
+    ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dc9k5mg7\main.py", line 8, in <module>
+    dict[a].append(b)
+    ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'append'

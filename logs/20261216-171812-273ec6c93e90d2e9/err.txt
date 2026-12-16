@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ztmztaul\main.py", line 4, in <module>
+    if(a[i+1] not in d):
+       ~^^^^^
+IndexError: list index out of range

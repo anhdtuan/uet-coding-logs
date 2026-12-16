@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v4eeu2q4\main.py", line 1, in <module>
+    m
+NameError: name 'm' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ftktn9c_\main.py", line 1, in <module>
+    m
+NameError: name 'm' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bovof8nr\main.py", line 1, in <module>
+    m
+NameError: name 'm' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ukh0e0dy\main.py", line 1, in <module>
+    m
+NameError: name 'm' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2w9c9g_6\main.py", line 1, in <module>
+    m
+NameError: name 'm' is not defined
