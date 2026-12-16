@@ -1,0 +1,8 @@
+=== #1 ===
+{'name':'Nguyen Van A'','age':9}
+=== #2 ===
+{'name':'Donald Trump'','age':74}
+=== #3 ===
+{'name':'Nguyen Dinh Bac'','age':22}
+=== #4 ===
+Calculated age is negative -2!

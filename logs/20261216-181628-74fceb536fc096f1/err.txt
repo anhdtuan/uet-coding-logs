@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jiyceu4s\main.py", line 5, in <module>
+    if(year-namsinh<0):
+       ~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dxpxecvx\main.py", line 5, in <module>
+    if(year-namsinh<0):
+       ~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c7ihxr1b\main.py", line 5, in <module>
+    if(year-namsinh<0):
+       ~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eiy78x9r\main.py", line 5, in <module>
+    if(year-namsinh<0):
+       ~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m20v3uno\main.py", line 5, in <module>
+    if(a[i] not in d and a[i+1]>k):
+                         ^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ua4vg4gr\main.py", line 5, in <module>
+    if(a[i] not in d and a[i+1]>k):
+                         ^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fdjm_hne\main.py", line 5, in <module>
+    if(a[i] not in d and a[i+1]>k):
+                         ^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-48p4di24\main.py", line 5, in <module>
+    if(a[i] not in d and a[i+1]>k):
+                         ^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n94r5lqd\main.py", line 5, in <module>
+    if(a[i] not in d and a[i+1]>k):
+                         ^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'

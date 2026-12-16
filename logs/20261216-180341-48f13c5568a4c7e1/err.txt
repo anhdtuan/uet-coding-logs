@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b2q8ma3r\main.py", line 4, in <module>
+    k,v=input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-85yw3ff7\main.py", line 4, in <module>
+    k,v=input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2bcvb_xo\main.py", line 4, in <module>
+    k,v=input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_75uadp8\main.py", line 4, in <module>
+    k,v=input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line

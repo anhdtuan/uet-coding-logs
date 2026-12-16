@@ -23,3 +23,83 @@ Traceback (most recent call last):
   File "C:\Users\Admin\AppData\Local\Temp\py-run-8lo3obp9\main.py", line 1, in <module>
     a
 NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0ssxp10j\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z33ac9us\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tbgnq0c1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x9w2wg85\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7k40j66y\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wjz962x8\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hcst5huq\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f1jd553a\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kcwa3eag\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sjite1x4\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-23jzob9l\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s7bl7aeh\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6k31wft3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-viaboadf\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jh55o4bw\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kebmfsld\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined

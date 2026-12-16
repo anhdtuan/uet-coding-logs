@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k7bacn47\main.py", line 6
+    print(f"Calculated age is negative {year-namsinh}}!")
+                                                     ^
+SyntaxError: f-string: single '}' is not allowed
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p2ne6ggu\main.py", line 6
+    print(f"Calculated age is negative {year-namsinh}}!")
+                                                     ^
+SyntaxError: f-string: single '}' is not allowed
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4pzaaw3z\main.py", line 6
+    print(f"Calculated age is negative {year-namsinh}}!")
+                                                     ^
+SyntaxError: f-string: single '}' is not allowed
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-17hgrqzt\main.py", line 6
+    print(f"Calculated age is negative {year-namsinh}}!")
+                                                     ^
+SyntaxError: f-string: single '}' is not allowed

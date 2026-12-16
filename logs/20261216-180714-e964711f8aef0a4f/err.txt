@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ddufy5ap\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hu0p_slc\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hs3c0ct8\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-odacl5xe\main.py", line 13, in <module>
+    ans=ans.sort()
+        ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yv49z1xi\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7szdasmr\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i1y47roz\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yhvqtv__\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-64yjq3hg\main.py", line 13, in <module>
+    ans=ans.sort()
+        ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o__nou35\main.py", line 11, in <module>
+    if(v>k):
+       ^^^
+TypeError: '>' not supported between instances of 'int' and 'str'

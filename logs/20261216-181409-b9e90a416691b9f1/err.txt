@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f3b8b7um\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ty54_cx8\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-409qnz0w\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l6joobgs\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z7c71t1i\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q2gxpwna\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gql_avnv\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hupt06jv\main.py", line 8
+    print(f"{'name': '{name}', 'age': {year-namsinh}")
+                                                     ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
