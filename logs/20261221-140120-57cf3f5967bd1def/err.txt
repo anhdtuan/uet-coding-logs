@@ -1,0 +1,76 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dq7rk0j5\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9cvndk26\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6rj3yl51\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4osp9a0u\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #6 ===
+Process killed due to timeout
+=== #7 ===
+Process killed due to timeout
+=== #8 ===
+Process killed due to timeout
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y4zbij1r\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-40e4t83k\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yy1156p6\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j7ww7dzp\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #14 ===
+Process killed due to timeout
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lverj3pq\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
+=== #21 ===
+Process killed due to timeout
+=== #22 ===
+Process killed due to timeout
+=== #23 ===
+Process killed due to timeout
+=== #24 ===
+Process killed due to timeout
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nnzszkz5\main.py", line 11, in <module>
+    if(hopso(i) and hopso(j) and x+y==n):
+                                 ^
+NameError: name 'x' is not defined
