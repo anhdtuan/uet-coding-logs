@@ -1,0 +1,10 @@
+=== #1 ===
+đây là biến global
+=== #2 ===
+đây là biến global
+=== #3 ===
+đây là biến global
+=== #4 ===
+đây là biến global
+=== #5 ===
+đây là biến global

@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o47c4a94\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-glup1g46\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kh92z0ei\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a8shqjix\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-srvgg7c6\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7xfccirp\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y9syvua7\main.py", line 4, in <module>
+    ans=max(ans,n[i:i+k].join())
+            ^^^
+NameError: name 'ans' is not defined. Did you mean: 'abs'?

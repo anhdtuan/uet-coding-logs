@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nlc4wmuk\main.py", line 1, in <module>
+    nums=list(map(int,inptu().split()))
+                      ^^^^^
+NameError: name 'inptu' is not defined. Did you mean: 'input'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h6xe_2xm\main.py", line 1, in <module>
+    nums=list(map(int,inptu().split()))
+                      ^^^^^
+NameError: name 'inptu' is not defined. Did you mean: 'input'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cxotu5f7\main.py", line 1, in <module>
+    nums=list(map(int,inptu().split()))
+                      ^^^^^
+NameError: name 'inptu' is not defined. Did you mean: 'input'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6plsjazy\main.py", line 1, in <module>
+    nums=list(map(int,inptu().split()))
+                      ^^^^^
+NameError: name 'inptu' is not defined. Did you mean: 'input'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2e_ylqg6\main.py", line 1, in <module>
+    nums=list(map(int,inptu().split()))
+                      ^^^^^
+NameError: name 'inptu' is not defined. Did you mean: 'input'?

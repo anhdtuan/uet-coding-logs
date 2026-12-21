@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d3ns8npg\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n9bv92jb\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-25t1h25n\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f615xipz\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zlibj4tz\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-opmwd825\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eed052b5\main.py", line 5
+    ans=max(ans,int(n[i:i+k])
+           ^
+SyntaxError: '(' was never closed

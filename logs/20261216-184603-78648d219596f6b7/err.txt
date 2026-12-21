@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q4dwf0rv\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2x_vzv28\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7xgwbo6r\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1ar_r_iw\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oi0dxhrv\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y78lu2vg\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t4scxlai\main.py", line 5, in <module>
+    ans=max(ans,(n[i:i+k]).join())
+                ~~~~~~~~~~~~~~~^^
+TypeError: str.join() takes exactly one argument (0 given)

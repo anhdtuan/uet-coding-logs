@@ -1,0 +1,1 @@
+nums=eval(input())
