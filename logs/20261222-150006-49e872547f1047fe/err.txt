@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xeasyu7t\main.py", line 8
+    i = inindice-1] if indices else -1
+                  ^
+SyntaxError: unmatched ']'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gnk2brbg\main.py", line 8
+    i = inindice-1] if indices else -1
+                  ^
+SyntaxError: unmatched ']'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-g4iy0j79\main.py", line 8
+    i = inindice-1] if indices else -1
+                  ^
+SyntaxError: unmatched ']'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nwa78awd\main.py", line 8
+    i = inindice-1] if indices else -1
+                  ^
+SyntaxError: unmatched ']'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-supha679\main.py", line 8
+    i = inindice-1] if indices else -1
+                  ^
+SyntaxError: unmatched ']'

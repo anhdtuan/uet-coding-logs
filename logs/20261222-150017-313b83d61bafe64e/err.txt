@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c_l8vhu6\main.py", line 6
+    for i, x in enumerate(a): k = bisect_right(tails, x); prev[i] = indices[k-1] if k elels-1; tails[k:k+1] = [x]; indices[k:k+1] = [i]
+                                                                    ^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rdctfynl\main.py", line 6
+    for i, x in enumerate(a): k = bisect_right(tails, x); prev[i] = indices[k-1] if k elels-1; tails[k:k+1] = [x]; indices[k:k+1] = [i]
+                                                                    ^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b1uezrns\main.py", line 6
+    for i, x in enumerate(a): k = bisect_right(tails, x); prev[i] = indices[k-1] if k elels-1; tails[k:k+1] = [x]; indices[k:k+1] = [i]
+                                                                    ^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zn6qmyc_\main.py", line 6
+    for i, x in enumerate(a): k = bisect_right(tails, x); prev[i] = indices[k-1] if k elels-1; tails[k:k+1] = [x]; indices[k:k+1] = [i]
+                                                                    ^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-txc7u4fo\main.py", line 6
+    for i, x in enumerate(a): k = bisect_right(tails, x); prev[i] = indices[k-1] if k elels-1; tails[k:k+1] = [x]; indices[k:k+1] = [i]
+                                                                    ^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

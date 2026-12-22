@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fwcjz_eh\main.py", line 3
+    print(*max((a[c[i]:c[i+1]] for i in range(len(cc-1)), key=len))
+                                                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4bw4_k7_\main.py", line 3
+    print(*max((a[c[i]:c[i+1]] for i in range(len(cc-1)), key=len))
+                                                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t8n055ga\main.py", line 3
+    print(*max((a[c[i]:c[i+1]] for i in range(len(cc-1)), key=len))
+                                                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b_2hz685\main.py", line 3
+    print(*max((a[c[i]:c[i+1]] for i in range(len(cc-1)), key=len))
+                                                        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rwdlw9kp\main.py", line 3
+    print(*max((a[c[i]:c[i+1]] for i in range(len(cc-1)), key=len))
+                                                        ^
+SyntaxError: invalid syntax
